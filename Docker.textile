@@ -15,3 +15,7 @@ Místo, kam se ukládají image k veřejnému nebo privátnímu sdílení, např
 h4. Docker Compose
 
 Nástroj na správu více kontejnerů najednou - hodí se v případě, že se spravuje několik na sobě závislých služeb (např. webový server a databáze, každá ve svém kontejneru).
+
+h4. Docker Swarm
+
+Nástroj na vytváření clusterů kontejnerů (pro potřeby škálování apod.).
