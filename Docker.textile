@@ -1,0 +1,17 @@
+h2. Pojmy
+
+h4. Image
+
+Popis obsahu kontejneru a postup jeho nastavení.
+
+h4. Kontejner
+
+Sada běžících služeb popsaných v image.
+
+h4. Registr
+
+Místo, kam se ukládají image k veřejnému nebo privátnímu sdílení, např. "Docker Hub":https://hub.docker.com/.
+
+h4. Docker Compose
+
+Nástroj na správu více kontejnerů najednou - hodí se v případě, že se spravuje několik na sobě závislých služeb (např. webový server a databáze, každá ve svém kontejneru).
