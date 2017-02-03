@@ -1,3 +1,29 @@
+h2. Často používané příkazy
+
+h6. docker ps [-a]
+
+Výpis běžících, resp. s parametrem @-a@ všech kontejnerů.
+
+h6. docker run -i -t --name testdummy ubuntu /bin/bash
+
+Spuštění kontejneru postaveného nad image @ubuntu@ v interaktivním módu a spuštění bashe. Kontejner bude mít jméno _testdummy_.
+
+h6. docker run -d --name testdummy ubuntu /bin/sh "while true; do echo hello world; sleep 1; done;"
+
+Spuštění kontejneru postaveného nad image @ubuntu@ se jménem @testdummy@ v módu démona a spuštění smyčky v bashi.
+
+h6. docker restart testdummy
+
+Restartování zastaveného kontejneru @testdummy@
+
+h6. docker attach testdummy
+
+Připojení se k běžícímu kontejneru @testdummy@.
+
+h6. docker logs [-f] [--tail [<n>] testdummy
+
+Zobrazení obsahu obrazovky kontejneru @testdummy@, který běží jako démon a tudíž ne v interaktivním módu. Parametr @-f@ slouží ke stálému přenosu obsahu obrazovky, parametr @--tail@ je stejný jako v Linuxu.
+
 h2. Pojmy
 
 h4. Image
