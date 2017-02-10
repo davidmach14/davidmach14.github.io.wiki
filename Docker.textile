@@ -4,6 +4,10 @@ h2. Zdroje informací
 "https://hub.docker.com":https://hub.docker.com
 "https://store.docker.com":https://store.docker.com
 
+h2. Užitečné odkazy
+
+"Pár tipů, jak napsat lepší Dockerfile":https://www.ludekvesely.cz/par-tipu-jak-napsat-lepsi-dockerfile/
+
 h2. Často používané příkazy
 
 h6. docker ps [-a]
