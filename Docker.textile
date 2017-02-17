@@ -7,6 +7,7 @@ h2. Zdroje informací
 h2. Užitečné odkazy
 
 "Pár tipů, jak napsat lepší Dockerfile":https://www.ludekvesely.cz/par-tipu-jak-napsat-lepsi-dockerfile/
+"Dockerizace Maven testů v CI Jenkins":https://www.zdrojak.cz/clanky/dockerizace-maven-testu-v-ci-jenkins/
 
 h2. Často používané příkazy
 
