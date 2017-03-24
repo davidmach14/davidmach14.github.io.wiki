@@ -13,3 +13,7 @@
 * [Style guide for Python code](https://www.python.org/dev/peps/pep-0008/)
 * [Učebnice jazyka Python aneb Létající cirkus](http://macek.sandbox.cz/texty/python-tutorial-cz/tut/tut.html)
 * [Full Stack Python](https://www.fullstackpython.com/)
+
+## Užitečné knihovny
+
+* [Click - package for creating beautiful command line interfaces](http://click.pocoo.org/)
