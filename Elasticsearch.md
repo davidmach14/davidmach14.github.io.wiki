@@ -1,0 +1,1 @@
+[Nástroje pro práci s Elasticsearch](https://www.ludekvesely.cz/nastroje-pro-praci-s-elasticsearch/)
