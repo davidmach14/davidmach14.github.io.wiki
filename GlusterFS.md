@@ -3,6 +3,7 @@
 * [GlusterFS Storage Cluster on CentOS 7](https://wiki.centos.org/HowTos/GlusterFSonCentOS)
 * [Manuál z ČVUT](https://support.dce.felk.cvut.cz/mediawiki/index.php/GlusterFS)
 * [Diskuse k odkazu na výše uvedený manuál](http://www.abclinuxu.cz/blog/kenyho_stesky/2015/2/glusterfs-3.6-a-par-blbosti-kolem)
+* [How to add new brick to replicated GlusterFS volume on Linux](https://www.cyberciti.biz/faq/howto-add-new-brick-to-existing-glusterfs-replicated-volume/)
 
 ## Prezentace
 
