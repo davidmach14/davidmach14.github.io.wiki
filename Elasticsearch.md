@@ -60,11 +60,26 @@ PUT datastream-000001
 }
 ```
 
+## Doplnění aliasu do existujících indexů
+
+```
+POST /_aliases
+{
+    "actions" : [
+        {
+            "add" : {
+                 "index" : "datastream*",
+                 "alias" : "datastream",
+                 "
+            }
+        }
+    ]
+}
+```
+
 ## Vytvoření indexu
 
 Viz. https://www.elastic.co/guide/en/elasticsearch/reference/current/indices-templates.html
-
-``
 
 
 ## Odkazy
